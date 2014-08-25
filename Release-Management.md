@@ -14,3 +14,8 @@ Total 1 (delta 0), reused 0 (delta 0)
 To git@github.com:gdha/upgrade-ux.git
  * [new tag]         1.0 -> 1.0
 ````
+
+To display the current set of tags use the command:
+````
+$ git tag
+````
