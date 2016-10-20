@@ -1,4 +1,23 @@
-After every new version it is required to tag github as following:
+# Upgrade-UX Release Process
+
+## Increase the release number
+When you are ready to create a new release we need to update the **VERSION** and adapt the **RELEASE_DATE** variables in the `upgrade-ux` script:
+
+````
+$ cd ~/projects/upgrade-ux/opt/upgrade-ux/bin
+$ vi upgrade-ux
+````
+and change `VERSION=1.7` to `VERSION=1.8` (as an example), and also modify the release date from `RELEASE_DATE=08-Sep-2016` to `RELEASE_DATE=20-Oct-2016` (also as an example).
+
+Also, we need to commit the change in our master branch:
+````
+$ git commit -a -m 'increasing version in upgrade-ux'
+$ git push
+````
+
+
+## Tag the master branch
+After every new version it is required to **tag** the `master` branch at _GitHub_ as following:
 
 ````
 $ cd ~/projects/upgrade-ux
@@ -18,4 +37,26 @@ To git@github.com:gdha/upgrade-ux.git
 To display the current set of tags use the command:
 ````
 $ git tag
+````
+
+## Create a software depot or package
+Currently we can create a software depot for HP-UX or a Linux package (rpm or debian style). Therefore, go into directory:
+````
+$ cd ~/projects/upgrade-ux/packaging/$(uname -s)
+````
+
+### HP-UX
+To build a software package on HP-UX you first need to become root and then type:
+````
+# make depot
+````
+
+### Linux
+To build a package on Linux type
+````
+$ make rpm
+````
+for Linux distributions based on RPM or for Debian based systems:
+````
+$ make debian
 ````
