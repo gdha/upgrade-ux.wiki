@@ -38,6 +38,8 @@ To display the current set of tags use the command:
 ````
 $ git tag
 ````
+## Update the CHANGELOG.rst file
+Run the `autogen.sh` script to re-generate the CHANGELOG.rst file. See project  https://github.com/vaab/gitchangelog.git to download the `autogen.sh` script and how to use it.
 
 ## Create a software depot or package
 Currently we can create a software depot for HP-UX or a Linux package (rpm or debian style). Therefore, go into directory:
