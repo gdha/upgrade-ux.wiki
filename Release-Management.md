@@ -62,3 +62,7 @@ for Linux distributions based on RPM or for Debian based systems:
 ````
 $ make debian
 ````
+
+## Close the milestone to create the release notes in WIKI section
+
+E.g. see https://github.com/gdha/upgrade-ux/wiki/Release-Notes-v1.32
